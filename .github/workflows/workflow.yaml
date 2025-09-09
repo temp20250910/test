@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
 
 env:
-  HUGO_BASEURL: https://kazuo278.github.io/intern-example/
+  HUGO_BASEURL: https://temp20250910.github.io/test/
 
 jobs:
   build-and-deploy:

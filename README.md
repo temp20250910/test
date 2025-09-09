@@ -1,3 +1,3 @@
 # intern-example
 
-[sample page](https://kazuo278.github.io/intern-example/)
+[sample page](https://temp20250910.github.io/test/)
